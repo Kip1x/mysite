@@ -1,0 +1,94 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #231f6b, #7c3aed);
+      overflow: hidden;
+    }
+
+    .container {
+      width: 380px;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 24px;
+      padding: 40px 30px;
+      color: white;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease;
+    }
+
+    .container h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 32px;
+      font-weight: 700;
+    }
+
+    .input-box {
+      margin-bottom: 20px;
+    }
+
+    .input-box input {
+      width: 100%;
+      padding: 14px 16px;
+      border: none;
+      outline: none;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.18);
+      color: white;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+
+    .input-box input::placeholder {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .input-box input:focus {
+      background: rgba(255,255,255,0.25);
+      transform: scale(1.02);
+    }
+    .login-btn {
+      margin-top: 12px;
+      width: 100%;
+      padding: 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.4);
+      background: transparent;
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .login-btn:hover {
+      background: rgba(255,255,255,0.15);
+    }
+
+
+    .back {
+    display: inline-block;
+    margin-bottom: 30px;
+    padding: 12px 25px;
+    background: white;
+    color: #5b21b6;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(118, 128, 33, 0.3);
+    transition: 0.3s;
+}
+
+.back-btn:hover { 
+    transform: translateX(-5px); 
+    background: #5b5e34; 
+}
